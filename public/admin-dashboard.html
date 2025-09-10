@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Admin - Dashboard</title>
+<link rel="stylesheet" href="/css/modern.css"></head><body>
+<header><div>Admin Dashboard</div><div><a href="#" id="logout" class="logout">Logout</a></div></header>
+<div class="container">
+  <nav><a href="#students">Students</a><a href="#announce">Announcements</a><a href="#grades">Grades</a><a href="#att">Attendance</a></nav>
+  <div class="card" id="students"><h2>Students</h2><table id="studentsTable"><tr><th>ID</th><th>Name</th><th>Class</th><th>Email</th><th>Username</th></tr></table>
+    <form id="createStudentForm" style="margin-top:12px"><h4>Create student</h4>
+      <label>Name<input name="name" required></label>
+      <label>Class<input name="class"></label>
+      <label>Roll Number<input name="roll_number"></label>
+      <label>Phone<input name="phone"></label>
+      <label>Email<input name="email"></label>
+      <label>Username<input name="username" required></label>
+      <label>Password<input name="password" type="password"></label>
+      <button type="submit">Create</button>
+    </form>
+  </div>
+
+  <div class="card" id="announce"><h3>Post Announcement</h3>
+    <form id="announceForm"><label>Title<input name="title" required></label><label>Body<textarea name="body" required></textarea></label><button>Post</button></form>
+  </div>
+
+  <div class="card" id="grades"><h3>Add Grade</h3>
+    <form id="gradeForm"><label>Student ID<input name="student_id" required></label><label>Subject<input name="subject" required></label><label>Grade<input name="grade" required></label><button>Add</button></form>
+  </div>
+
+  <div class="card" id="att"><h3>Mark Attendance</h3>
+    <form id="attForm"><label>Student ID<input name="student_id" required></label><label>Date<input type="date" name="date" required></label><label>Status<select name="status"><option>present</option><option>absent</option></select></label><button>Mark</button></form>
+  </div>
+
+</div>
+<script src="/js/admin.js"></script>
+</body></html>
